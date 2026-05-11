@@ -5,10 +5,62 @@ body {
     padding-left: 1%;
     }
     
-    /*h1 & font*/
     h1{
-        color:rgb(247, 238, 209);
+        color: rgb(245, 230, 178);
         font-family: gorditas, gorditas bold ;
         text-shadow: 0 0 10px #9ec3ce;
     
     }
+
+    h2{
+        font-family: gorditas, gorditas bold ;
+        color: rgb(245, 230, 178);
+    }
+
+    p{
+        font-family: "Cause", cursive;
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+
+    .method1{
+        border: 5px dashed rgb(245, 230, 178);
+        border-radius: 10px;
+        box-shadow: 0 0 10px #9ec3ce;
+        color: rgb(247, 238, 209);
+        text-shadow: 0 0 10px #9ec3ce;
+        display: inline-flex;
+        align-items: center;
+        width: 750px;
+        margin-left: 20px;
+    }
+
+    .method2{
+        padding-left: 1%;
+        border: 5px dashed rgb(247, 238, 209);
+        border-radius: 10px;
+        box-shadow: 0 0 10px #9ec3ce;
+        color: rgb(247, 238, 209);
+        text-shadow: 0 0 10px #9ec3ce;
+        display: inline-flex;
+        align-items: center;
+        width: 750px;
+        margin-left: 20px;
+    }
+
+    a{
+        color: rgb(247, 238, 209);
+        text-shadow: 0 0 10px #9ec3ce;
+        text-decoration: none;
+    }
+
+    a:hover{
+        color: rgb(135, 178, 227);
+        text-decoration: underline;
+    }
+
+    .cause{
+  font-family: "Cause", cursive;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
